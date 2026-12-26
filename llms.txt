@@ -1,0 +1,15 @@
+# terragohan
+
+> The terragohan harvest calendar — a new indie project, tool, or video every two weeks.
+
+## Pages
+- [Harvest calendar](https://terragohan.com/): the next drop and an archive of everything released so far.
+- [RSS feed](https://terragohan.com/rss.xml): same calendar, syndicated.
+- [Terms & attribution](https://terragohan.com/terms): fan-project disclaimer, credits, and privacy notes.
+
+## Released projects
+- [Gargoyles vs. Palmer Lucky's Warhound](https://youtu.be/yTzR-rj_Oug): A short parody imagining what might happen if Palmer Lucky of Anduril were found by Disney's Gargoyles from the 90s — in a world where Warhound builds cloned, gene-edited war dogs.
+- [form2email](https://form2email.terragohan.com/): Give any HTML form a public URL — point your form at it and every submission lands in your email. No backend or signup required.
+- [Entertainment Harness](https://terragohan.github.io/entertainment-harness): Local-first media collection manager, recap generator, and video pipeline. Turn manga and book chapters into narrated recap videos using local models — no cloud required.
+- [Kenja no Mago Recap](https://youtu.be/iouSNV1y8pg): A recap of Kenja no Mago (Wise Man's Grandchild) on YouTube.
+- [mcptunnels](https://terragohan.github.io/mcptunnels/): Give a local MCP server a public URL with one command. No accounts, no signup, no config files.
